@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-11T22:43:27.398661+00:00",
+  "_captured_run_id": "r_019eb8d598f37302a7361750b1ee0c50",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA obesity",
+    "NOTE: Read 15 rows from DATALINES",
+    "NOTE: PROC MCMC",
+    "NOTE: PROC MCMC completed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

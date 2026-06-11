@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_partitioned_iml",
+  "source_file": "partitioneddatamatrix macro.sas",
+  "source_blob_sha": "c9070c8573aacfe49680428a7896af0871b4a8bc",
+  "source_commit": "34af091fd611c4ee6b002225abcc4ebfbd47b096",
+  "tier": "real_bundle",
+  "notes": "Exercises the PROC IML matrix operations from %partitionedDataMatrix: reshape panel data into N x T matrices, compute cross-time correlations (rho function), build lag-1 covariate structure. Uses mock 12-subject, 3-wave panel data. Caller written for macro library with no existing callers in repo. The macro itself blocks on PROC IML VARIABLES keyword (regression test 403051 filed)."
+}

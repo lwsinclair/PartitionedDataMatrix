@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_mcmc_bayesian",
+  "source_file": "README.md",
+  "source_blob_sha": "n/a",
+  "source_commit": "34af091fd611c4ee6b002225abcc4ebfbd47b096",
+  "tier": "real_bundle",
+  "notes": "PROC MCMC Bayesian logistic model from the README example -- the downstream step that consumes the partitioned data matrix output. Uses mock data representing what mydata3 would contain after %partitionedDataMatrix completes. Parameters b0-b12 match the README specification exactly: intercept, race, and lagged alcohol/feelingscale/tvhrs/activityscale predictors."
+}

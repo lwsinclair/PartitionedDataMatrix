@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-11T22:43:09.812905Z",
+  "_captured_run_id": "r_019eb8d4d4f17721a25526646e3b9f1d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA mockpanel",
+    "NOTE: Read 36 rows from DATALINES",
+    "NOTE: PROC IML"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
